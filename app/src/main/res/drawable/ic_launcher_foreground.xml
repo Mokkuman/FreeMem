@@ -1,0 +1,9 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- Simple "memory chip" glyph -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M36,36h36v36h-36z M44,44v20h20v-20z" android:fillType="evenOdd" />
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M42,28h4v8h-4z M52,28h4v8h-4z M62,28h4v8h-4z M42,72h4v8h-4z M52,72h4v8h-4z M62,72h4v8h-4z M28,42h8v4h-8z M28,52h8v4h-8z M28,62h8v4h-8z M72,42h8v4h-8z M72,52h8v4h-8z M72,62h8v4h-8z" />
+</vector>

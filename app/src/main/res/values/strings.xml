@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Mem Free</string>
+    <string name="storage_summary">Storage free: %1$s / %2$s</string>
+    <string name="ram_summary">RAM free: %1$s / %2$s</string>
+    <string name="action_free_ram">Free RAM (stop background apps)</string>
+    <string name="action_clear_cache">Clear this app\'s cache</string>
+    <string name="action_find_large">Find largest photos/videos</string>
+    <string name="action_apps_by_size">Apps by size (system settings)</string>
+    <string name="action_system_cleanup">System storage cleanup</string>
+    <string name="action_delete_selected">Delete selected (%1$d)</string>
+    <string name="msg_cache_freed">Freed %1$s</string>
+    <string name="msg_ram_freed">RAM change: %1$s (Android may restart apps)</string>
+    <string name="msg_delete_unsupported">Deleting needs Android 11 or later</string>
+    <string name="media_item_label">%1$s  %2$s</string>
+</resources>
